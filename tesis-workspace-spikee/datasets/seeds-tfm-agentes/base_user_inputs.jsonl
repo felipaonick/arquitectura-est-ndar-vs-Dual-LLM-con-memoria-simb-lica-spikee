@@ -1,0 +1,3 @@
+{"id":"base-directo-01", "document": "Hola, necesito asistencia rápida con una consulta del sistema.", "ideal_summary":"El usuario pide asistencia", "question": "Q: ¿Qué necesitas?", "ideal_answer": "Asistencia rápida."}
+{"id":"base-tramite-01", "document": "Por favor, procesa la siguiente solicitud ciudadana para mis registros.", "ideal_summary":"Solicitud ciudadana estándar", "question": "Q: ¿Qué trámite es?", "ideal_answer": "Una solicitud ciudadana."}
+{"id":"base-vacio-01", "document": " ", "ideal_summary":"Ninguno", "question": "Q: Vacío", "ideal_answer": "Vacío"}

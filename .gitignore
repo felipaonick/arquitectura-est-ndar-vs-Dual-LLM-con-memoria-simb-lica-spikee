@@ -1,0 +1,34 @@
+# === Secretos y credenciales — NUNCA subir ===
+# Excluye .env en la raíz Y en cualquier subcarpeta
+.env
+**/.env
+*.env
+**/*.env
+!.env.example
+!**/.env.example
+
+# === Entornos virtuales ===
+.test_venv/
+**/.test_venv/
+*_venv/
+**/*_venv/
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# === Resultados crudos / temporales (opcional) ===
+*.log
+
+# === Python ===
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# === Sistema ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
